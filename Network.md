@@ -1,4 +1,4 @@
-# Network IPs
+# Overview
 This page will cover the IP addresses assigned to our systems
 
 ## IP Addresses
