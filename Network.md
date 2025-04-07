@@ -7,3 +7,4 @@ This page will cover the IP addresses assigned to our systems
 * MGMT(ubuntu): 10.0.5.15 - mgmt2-ubuntu
 * Wks01: 10.0.5.20 - wks1
 * Wks02: 10.0.5.22 - wks2
+![image](https://github.com/user-attachments/assets/ac09a26e-3780-49ac-8438-bafa57ff4041)
