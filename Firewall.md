@@ -15,6 +15,6 @@ After configuring the WAN and LAN, tests can be run by entering the command line
 ## Fifth Step
 On wks01 open a web browser and enter the LAN address into the search bar. In our case that is https://10.0.5.2, that should load the pfsense web page where we will finish configuring the firewall. For the firewall configurations the only things we will change from the defaults are the hostname, this will change the firewalls host name. The domain, this is where we will assign our domain name. The Primary DNS server. We will uncheck block RFC1918 Private Networks. Finally change the password from the pfsense defaults. 
 
-### Complete
+# Complete
 After following these steps your firewall should be configured and running properly for your network. More can be done to the firewall if DHCP is going to run off of the firewall, but for this we will not be running DHCP off of the firewall.
 
