@@ -9,4 +9,5 @@ This page will cover the IP addresses assigned to our systems
 * Wks02: 10.0.5.22 - wks2
 * dc01: 10.0.5.25 - dc1-final
 * dc02: 10.0.5.30 - dc2-final
-![image](https://github.com/user-attachments/assets/ac09a26e-3780-49ac-8438-bafa57ff4041)
+![image](https://github.com/user-attachments/assets/bd86e827-9547-4fac-83f1-bd7a9b19abe0)
+
