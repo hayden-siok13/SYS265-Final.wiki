@@ -9,6 +9,8 @@ This page will cover the IP addresses assigned to our systems. It will also incl
 * Wks02: 10.0.5.22 - wks2
 * dc01: 10.0.5.25 - dc1-final
 * dc02: 10.0.5.30 - dc2-final
+*dhcp1: 10.0.5.40 - dhcp1
+*dhcp2:10.0.5.45 -dhcp2
 
 ![image](https://github.com/user-attachments/assets/86f0e252-7ff3-4951-9049-4a4657519320)
 
