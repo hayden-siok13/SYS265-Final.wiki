@@ -1,5 +1,5 @@
 # Overview
-This page will cover the IP addresses assigned to our systems
+This page will cover the IP addresses assigned to our systems. It will also include a diagram of our network.
 
 ## IP Addresses
 * Firewall: WAN: 10.0.17.75 LAN: 10.0.5.2
