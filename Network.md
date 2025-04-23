@@ -11,6 +11,8 @@ This page will cover the IP addresses assigned to our systems. It will also incl
 * dc02: 10.0.5.30 - dc2-final
 * dhcp1: 10.0.5.40 - dhcp1
 * dhcp2:10.0.5.45 -dhcp2
+* dfs1:10.0.5.50 -dfs1
+* dfs2:10.0.5.55 -dfs2
 
 ![image](https://github.com/user-attachments/assets/86f0e252-7ff3-4951-9049-4a4657519320)
 
