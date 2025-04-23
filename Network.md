@@ -18,5 +18,5 @@ This page will cover the IP addresses assigned to our systems. It will also incl
 
 ![image](https://github.com/user-attachments/assets/86f0e252-7ff3-4951-9049-4a4657519320)
 
-![image](https://github.com/user-attachments/assets/9cb53395-5a00-4702-b583-02d12946daf2)
+![image](https://github.com/user-attachments/assets/266b968d-9267-4121-8d42-ae4db74e120e)
 
